@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Đề ôn TOCFL A1</title>
+<meta name="description" content="Đề luyện thi TOCFL A1 gồm 100 câu nghe và đọc, dùng từ vựng giáo trình Đương Đại 1. Học sinh nhập tên, làm bài luyện tập hoặc kiểm tra có tính giờ, nộp bài và nhận mã kết quả. Giáo viên dán mã để xem bảng điểm cả lớp và câu sai nhiều. Giao diện phiếu trả lời trắc nghiệm màu hồng đỏ. A Chinese mock exam app, quiz, classroom test.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1014);--ink:light-dark(#22141a,#f8e9ee);--pk:light-dark(#c9184a,#ff6b92);--sheet:light-dark(#ffe3ea,#3a1822);--line:light-dark(#f0a9bb,#75394a);--mut:light-dark(#74525e,#d0a8b4);--on:light-dark(#fff,#1d1014);--ok:light-dark(#0b6e8a,#6fd0ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+[lang=zh-Hant]{font-family:"LXGW WenKai TC","BiauKai","DFKai-SB","PingFang TC","Noto Sans TC",serif;font-size:1.22em;line-height:1.65}
+.in{max-width:1000px;margin:auto;padding:0 max(16px,4vw)}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 8px}h2{font-size:22px;line-height:1.3;margin:44px 0 12px;padding-top:14px;border-top:3px solid var(--pk)}p{margin:.4em 0}
+button,select{font:inherit;color:inherit;min-height:44px;border-radius:8px;border:1.5px solid var(--pk);background:var(--bg);padding:6px 16px;cursor:pointer}
+button.p{background:var(--pk);color:var(--on);font-weight:700}
+:focus-visible{outline:3px solid var(--ok);outline-offset:2px}html{scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sheet);padding:32px 0 24px}
+.om{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:20px 0 14px}@media(max-width:640px){.om{grid-template-columns:1fr}}
+.om b{display:block;margin-bottom:6px}.gr{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.gr button{min-height:30px;padding:0;border-radius:99px;font-size:13px;border-color:var(--line);font-variant-numeric:tabular-nums}
+.gr .a{background:var(--ink);color:var(--bg);border-color:var(--ink)}.gr .r{background:var(--ok);color:var(--bg);border-color:var(--ok)}.gr .w{background:var(--pk);color:var(--on);border-color:var(--pk)}
+nav{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1.5px solid var(--line)}nav .in{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:8px;padding-bottom:8px}
+nav [aria-pressed=true]{background:var(--pk);color:var(--on);font-weight:700}#tm{margin-left:auto;font-variant-numeric:tabular-nums}
+@media(max-width:480px){nav button{padding:6px 11px}}[hidden]{display:none!important}.om>:only-child,.om>[hidden]+div{grid-column:1/-1}
+@media(max-width:600px){#gv .stack{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1.5px solid var(--line)}#gv .stack td{border:0;padding:3px 0}.stack td[data-l]::before{content:attr(data-l);display:inline-block;width:6.5em;color:var(--mut)}}
+</style>
+<header><div class="in"><h1>Đề ôn TOCFL A1</h1>
+<p>50 câu nghe và 50 câu đọc, phủ từ vựng 15 bài của <span lang="zh-Hant">當代中文課程 1</span>. Đáp án được xáo lại mỗi lần làm mới.</p>
+<div class="om" id="om"><div id="on"><b>Nghe</b><div class="gr" id="gn"></div></div><div id="od"><b>Đọc</b><div class="gr" id="gd"></div></div></div>
+<p id="st" aria-live="polite"></p></div></header>
+<nav id="nv"><div class="in"><button id="tn">Nghe</button><button id="td">Đọc</button><button id="tm">Bấm giờ 60 phút</button><button id="sub" class="p">Nộp bài</button></div></nav>
+<style>
+#res{background:var(--sheet);padding:24px 0}#res h2{border:0;margin:0;padding:0}.big{font-size:clamp(40px,8vw,64px);font-weight:700;line-height:1.1;color:var(--pk)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 90px 48px;gap:10px;align-items:center;margin:6px 0;font-size:15px}.bar i{height:12px;background:var(--bg);border-radius:9px;overflow:hidden}.bar i::after{content:"";display:block;height:100%;width:var(--v);background:var(--ok)}
+.wd span{display:inline-block;margin:0 12px 2px 0}.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.au{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0}
+.q{padding:16px 0;border-bottom:1px solid var(--line)}.q>.h{display:flex;gap:12px;align-items:baseline}.n{font-weight:700;color:var(--pk);min-width:30px}
+.op{display:grid;gap:6px;margin:8px 0 0 42px}@media(max-width:480px){.op{margin-left:0}}
+.op label{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 12px;border-radius:8px;border:1.5px solid transparent;cursor:pointer}.op label:hover{border-color:var(--line)}
+.op input{appearance:none;flex:none;width:22px;height:22px;border:1.5px solid var(--pk);border-radius:50%;margin:0}.op input:checked{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 3px var(--bg)}
+.op .r{border-color:var(--ok);font-weight:700}.op .w{border-color:var(--pk);text-decoration:line-through}
+.tx{background:var(--sheet);padding:16px 20px;border-radius:8px;margin:20px 0 6px}.tx p{margin:.15em 0;white-space:pre-wrap}.tx u{text-decoration:none;border-bottom:2px solid var(--pk);padding:0 12px;font-weight:700}
+.cd{max-width:520px;background:var(--bg);border:2px solid var(--pk)}.cd p:first-child{font-weight:700;font-size:1.15em}
+.nt{margin:8px 0 0 42px;color:var(--ok)}@media(max-width:480px){.nt{margin-left:0}}.sc{background:var(--sheet);border-radius:8px;padding:8px 14px;width:100%}.sc p{margin:0}
+.mt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 0}.mt select{min-width:84px}.ol p{margin:.2em 0}
+footer{background:var(--sheet);margin-top:48px;padding:28px 0 48px}summary{cursor:pointer;min-height:44px;font-weight:700}small{font-size:14px;color:var(--mut)}
+</style>
+<style>
+#sf{max-width:620px;display:grid;gap:18px;padding-top:28px;padding-bottom:20px}#sf label.f{display:grid;gap:4px;font-weight:600}
+input[type=text],textarea{font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--pk);border-radius:8px;padding:10px 12px;width:100%;min-height:44px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}legend{font-weight:600;padding:0 0 6px}
+.ch{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:8px;padding:10px 14px;cursor:pointer}.ch:has(:checked){border-color:var(--pk);background:var(--sheet)}
+.ch input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--pk)}.ch small{display:block}
+.er{color:var(--pk);font-weight:600;margin:0}.cdx{word-break:break-all;font:14px/1.5 ui-monospace,monospace;background:var(--bg);border:1.5px dashed var(--pk);border-radius:8px;padding:12px;margin:8px 0}
+#gv table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}#gv th,#gv td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}#gv td button{min-height:36px;padding:2px 10px}
+.hs{display:grid;grid-template-columns:48px minmax(0,1fr) 70px;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.hs b{color:var(--pk)}
+</style>
+<form id="sf" class="in" hidden>
+<label class="f">Họ và tên<input type="text" id="nm" maxlength="60" autocomplete="name"></label>
+<label class="f">Lớp<input type="text" id="cl" maxlength="30"></label>
+<fieldset id="fm"><legend>Cách làm bài</legend>
+<label class="ch"><input type="radio" name="mode" id="m1" value="luyen"><span>Luyện tập<small>Không giới hạn giờ, được mở lời thoại phần nghe.</small></span></label>
+<label class="ch"><input type="radio" name="mode" id="m2" value="thi"><span>Kiểm tra<small>60 phút mỗi phần, hết giờ tự nộp, không xem lời thoại.</small></span></label></fieldset>
+<fieldset><legend>Phần thi</legend>
+<label class="ch"><input type="radio" name="scope" id="s1" value="all"><span>Cả đề, 100 câu</span></label>
+<label class="ch"><input type="radio" name="scope" id="s2" value="nghe"><span>Phần nghe, 50 câu</span></label>
+<label class="ch"><input type="radio" name="scope" id="s3" value="doc"><span>Phần đọc, 50 câu</span></label></fieldset>
+<div id="vt"><button type="button" id="tv">Thử giọng đọc</button> <span class="ms"></span>
+<label class="ch" style="margin-top:10px"><input type="checkbox" id="hp"><span>Máy em không đọc được tiếng Trung<small>Cho phép xem lời thoại. Bài nộp sẽ ghi chú điều này.</small></span></label></div>
+<p class="er" id="er" role="alert"></p><button class="p">Bắt đầu làm bài</button></form>
+<section id="gv" class="in" hidden><h2>Bảng điểm của lớp</h2>
+<p>Gửi học sinh liên kết của trang. Khi nộp bài, học sinh nhận mã kết quả và gửi lại cho thầy cô. Dán một hoặc nhiều mã vào đây, có lẫn chữ khác cũng được.</p>
+<p><small>Muốn mọi người vào thẳng chế độ kiểm tra, thêm <b>#kiem-tra</b> vào cuối liên kết.</small></p>
+<textarea id="pc" rows="4" aria-label="Mã kết quả" placeholder="TOCFL1...."></textarea>
+<div class="ac"><button class="p" id="ad">Thêm vào bảng</button><button id="cp">Chép bảng sang Excel</button><button id="xa">Xóa hết</button></div><p id="gm" aria-live="polite"></p>
+<div id="gt"></div></section>
+<section id="res" hidden><div class="in" id="ri"></div></section>
+<main class="in" id="m"></main>
+<footer><div class="in"><p><a href="../" style="color:inherit">Xem các app khác</a></p><p><a href="#giao-vien" id="lg" style="color:inherit">Dành cho giáo viên: xem bảng điểm</a></p><details id="vd"><summary>Từ vựng 15 bài có trong đề</summary><p><small>Bấm một từ để tới câu đầu tiên có từ đó.</small></p><div id="vl"></div></details>
+<p><small>Đề luyện tự soạn, không phải đề chính thức. Phần nghe của đề thật dùng hình ảnh; đề này thay bằng lựa chọn chữ. Điểm ở đây là số câu đúng, không phải thang điểm TOCFL.</small></p></div></footer>
+<script src="data.js"></script><script src="vocab.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='tocfl-a1-v1',AB='ABCDEF';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),zh=(s,t='span')=>`<${t} lang="zh-Hant">${esc(s)}</${t}>`;
+const Q=[];let no=0;
+for(const p of PARTS){
+  if(p.match)p.match.forEach(g=>{g.first=no+1;for(let k=0;k<5;k++)Q[++no]={p,g,m:k,txt:g.s+g.o.join(' ')}});
+  else (p.groups||[{items:p.items}]).forEach(g=>{g.first=no+1;g.items.forEach(x=>{Q[++no]=Object.assign(x,{p,g,txt:[g.a,g.s,(g.card||[]).join(' '),x.a,x.s,x.q,x.o.join(' ')].join(' ')})})});
+}
+const blank=()=>({seed:1+Math.floor(Math.random()*1e6),ans:{},done:false,sec:'nghe',end:0,on:false,name:'',cls:'',mode:'luyen',scope:'all',t0:0,t1:0,help:false,code:''});
+let S=blank();
+const inS=i=>S.scope==='all'||(i<=50)===(S.scope==='nghe'),ids=()=>Array.from({length:100},(_,k)=>k+1).filter(inS);
+const seeT=()=>S.done||S.mode==='luyen'||S.help;
+const good=d=>d&&typeof d==='object'&&d.ans&&d.seed;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuf=(n,k)=>{let r=(S.seed*7919+k*104729)%2147483647||1;const a=[...Array(n).keys()];for(let i=0;i<6;i++)r=r*48271%2147483647;for(let i=n-1;i>0;i--){r=r*48271%2147483647;const j=r%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const right=i=>S.ans[i]===(Q[i].m??0);
+// ---- đọc tiếng
+let rate=.85,run=0;
+const voice=()=>{const v=window.speechSynthesis?speechSynthesis.getVoices():[];return v.find(x=>/zh[-_]TW|Hant/i.test(x.lang))||v.find(x=>/^(zh|cmn)/i.test(x.lang)&&!/HK/i.test(x.lang))};
+function play(t,msg){
+  if(!window.speechSynthesis){msg.textContent='Trình duyệt này không đọc được. Hãy mở lời thoại.';return}
+  speechSynthesis.cancel();const id=++run,v=voice();msg.textContent=v||!speechSynthesis.getVoices().length?'':'Máy chưa có giọng tiếng Trung. Hãy cài giọng zh-TW hoặc mở lời thoại.';
+  const L=t.split('|');let i=0;
+  const next=()=>{if(id!==run||i>=L.length)return;const s=L[i++],u=new SpeechSynthesisUtterance(s.replace(/^[男女]：/,''));u.lang='zh-TW';if(v)u.voice=v;u.rate=rate;u.pitch=s[0]==='男'?.75:s[0]==='女'?1.25:1;u.onend=()=>setTimeout(next,350);speechSynthesis.speak(u)};next()}
+// ---- vẽ
+const gap=(s,f,m)=>s.split('|').map(l=>`<p>${esc(l).replace(/\{(\d)\}/g,(_,d)=>`<u>${S.done&&m?AB[m.indexOf(d-1)]:f+ +d-1}</u>`)}</p>`).join('');
+const audio=(t,i)=>`<div class="au"><button data-play="${i}">Nghe</button>${seeT()?`<button data-sc="${i}" aria-expanded="${S.done}">Lời thoại</button>`:''}<span class="ms"></span>${seeT()?`<div class="sc" ${S.done?'':'hidden'}>${t.split('|').map(l=>zh(l,'p')).join('')}</div>`:''}</div>`;
+const opts=(i)=>{const x=Q[i];return`<div class="op" role="radiogroup" aria-label="Câu ${i}">${shuf(x.o.length,i).map(k=>`<label class="${S.done?(k===0?'r':S.ans[i]===k?'w':''):''}"><input type="radio" id="q${i}-${k}" name="q${i}" value="${k}" ${S.ans[i]===k?'checked':''} ${S.done?'disabled':''}>${zh(x.o[k])}</label>`).join('')}</div>${S.done?(S.ans[i]===undefined?`<p class="nt">Chưa trả lời.</p>`:'')+(x.n?`<p class="nt">${esc(x.n)}</p>`:''):''}`};
+function draw(){
+  $('m').innerHTML=PARTS.filter(p=>p.sec===S.sec).map(p=>{
+    let h=`<h2>${esc(p.t)}</h2>`;
+    if(p.match)return h+p.match.map(g=>{const od=shuf(6,g.first);return`<div class="tx" lang="zh-Hant">${gap(g.s,g.first,0)}</div><div class="ol">${od.map((k,j)=>`<p><b>${AB[j]}.</b> ${zh(g.o[k])}</p>`).join('')}</div>`+[0,1,2,3,4].map(k=>{const i=g.first+k;return`<div class="mt" id="c${i}"><label class="n" for="q${i}">${i}</label><select id="q${i}" data-q="${i}" ${S.done?'disabled':''}><option value="">Chọn</option>${od.map((o,j)=>`<option value="${o}" ${S.ans[i]===o?'selected':''}>${AB[j]}</option>`).join('')}</select>${S.done?`<span style="color:var(--${right(i)?'ok':'pk'})">${right(i)?'Đúng':'Đáp án: '+AB[od.indexOf(k)]}</span>`:''}</div>`}).join('')}).join('');
+    return h+(p.groups||[{items:p.items,first:p.items&&Q.findIndex(x=>x&&x.p===p)}]).map(g=>
+      (g.a?audio(g.a,'g'+g.first):'')+(g.card?`<div class="tx cd">${g.card.map(l=>zh(l,'p')).join('')}</div>`:'')+(g.s?`<div class="tx" lang="zh-Hant">${gap(g.s,g.first)}</div>`:'')+
+      g.items.map((x,k)=>{const i=g.first+k;return`<div class="q" id="c${i}"><div class="h"><span class="n">${i}</span><div>${x.a?audio(x.a,i):''}${x.s?zh(x.s,'p'):''}${x.q?zh(x.q,'p'):''}${!x.a&&!x.s&&!x.q?`<span>Chỗ trống ${i}</span>`:''}</div></div>${opts(i)}</div>`}).join('')).join('')}).join('');
+  sheet();
+}
+function sheet(){
+  const row=(a,b)=>{let h='';for(let i=a;i<=b;i++)h+=`<button data-go="${i}" aria-label="Câu ${i}" class="${S.done?(right(i)?'r':'w'):S.ans[i]!==undefined?'a':''}">${i}</button>`;return h};
+  $('gn').innerHTML=row(1,50);$('gd').innerHTML=row(51,100);
+  const n=Object.keys(S.ans).length,who=S.name?S.name+(S.cls?', lớp '+S.cls:'')+'. ':'';$('st').textContent=who+(S.done?'Đã nộp bài. Xanh là đúng, đỏ là sai hoặc bỏ trống.':`Đã trả lời ${n}/${ids().length} câu. Bài làm được lưu trên trình duyệt này.`);$('on').hidden=$('tn').hidden=S.scope==='doc';$('od').hidden=$('td').hidden=S.scope==='nghe';
+  $('tn').setAttribute('aria-pressed',S.sec==='nghe');$('td').setAttribute('aria-pressed',S.sec==='doc');$('sub').textContent=S.done?'Làm đề mới':'Nộp bài';
+}
+const hit=VOCAB.map(([w,l])=>{const a=[];for(let i=1;i<=100;i++)if(Q[i].txt.includes(w))a.push(i);return{w,l,a}});
+function result(){
+  $('res').hidden=!S.done||!S.on||isG();if(!S.done)return;const I=ids(),N=I.length;
+  const c=f=>{let r=0,t=0;for(const i of I)if(f(Q[i])){t++;if(right(i))r++}return[r,t]};
+  const bad=I.filter(i=>!right(i));
+  const by={};hit.filter(h=>h.a.length<=4&&h.a.some(i=>bad.includes(i))).forEach(h=>(by[h.l]=by[h.l]||[]).push(h.w));
+  $('ri').innerHTML=`<h2>Kết quả</h2><p class="big">${N-bad.length}/${N}</p>${S.scope==='all'?`<p>Nghe ${c(x=>x.p.sec==='nghe')[0]}/50, đọc ${c(x=>x.p.sec==='doc')[0]}/50</p>`:''}${S.code?`<p><b>Mã kết quả, gửi cho thầy cô:</b></p><div class="cdx" id="cx">${esc(S.code)}</div><div class="ac"><button class="p" id="cc">Chép mã kết quả</button></div><p>&nbsp;</p>`:''}${PARTS.filter(p=>S.scope==='all'||p.sec===S.scope).map(p=>{const[r,t]=c(x=>x.p===p);return`<div class="bar"><span>${esc(p.t)}</span><i style="--v:${r/t*100}%"></i><b>${r}/${t}</b></div>`}).join('')}${bad.length?`<details><summary>Từ nên ôn lại, lấy từ các câu sai</summary>${Object.keys(by).map(l=>`<p class="wd"><b>Bài ${l}:</b> ${by[l].map(w=>zh(w)).join('')}</p>`).join('')}</details>`:''}<div class="ac">${bad.length?'<button class="p" id="rw">Làm lại câu sai</button>':''}<button id="nw">Làm đề mới</button></div>`;
+}
+const all=()=>{draw();result();view();save()};
+function go(i){const s=i>50?'doc':'nghe';if(s!==S.sec){S.sec=s;all()}$('c'+i).scrollIntoView({block:'center'})}
+
+// ---- mã kết quả
+const sum=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h.toString(36)};
+const enc=o=>{const t=btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');return`TOCFL1.${t}.${sum(t)}`};
+const dec=c=>{try{const[,t,k]=c.split('.');if(sum(t)!==k)return null;const o=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0))));return Array.isArray(o)&&/^[0-5-]{100}$/.test(o[7])?{c,name:String(o[0]),cls:String(o[1]),mode:o[2],scope:o[3],t0:+o[4],t1:+o[5],help:!!o[6],a:o[7]}:null}catch(e){return null}};
+const isG=()=>location.hash==='#giao-vien';
+function view(){const g=isG(),w=S.on&&!g;$('om').hidden=$('nv').hidden=$('m').hidden=!w;$('sf').hidden=g||S.on;$('gv').hidden=!g;$('vd').hidden=!g&&!(S.on&&(S.done||S.mode==='luyen'));
+  $('lg').textContent=g?'Về trang làm bài':'Dành cho giáo viên: xem bảng điểm';$('lg').href=g?'#lam-bai':'#giao-vien';$('st').hidden=!w;$('res').hidden=!w||!S.done;
+  if(!g&&!S.on){if(location.hash==='#kiem-tra')S.mode='thi';$('fm').hidden=location.hash==='#kiem-tra';$('nm').value=S.name;$('cl').value=S.cls;document.querySelectorAll('#sf [type=radio]').forEach(x=>x.checked=S[x.name]===x.value);$('hp').checked=S.help;$('vt').hidden=S.scope==='doc'}
+  if(g)teach()}
+$('sf').addEventListener('input',e=>{const t=e.target;if(t.type==='radio')S[t.name]=t.value;else if(t.id==='hp')S.help=t.checked;else S[t.id==='nm'?'name':'cls']=t.value;$('vt').hidden=S.scope==='doc';save()});
+$('sf').addEventListener('submit',e=>{e.preventDefault();S.name=S.name.trim();S.cls=S.cls.trim();if(!S.name){$('er').textContent='Em hãy nhập họ và tên.';$('nm').focus();return}$('er').textContent='';S.on=true;S.t0=Date.now();S.sec=S.scope==='doc'?'doc':'nghe';S.end=S.mode==='thi'?S.t0+(S.scope==='all'?72e5:36e5):0;ask=false;all();tick();scrollTo(0,0)});
+function fresh(){const o=S;S=Object.assign(blank(),{name:o.name,cls:o.cls,mode:o.mode,scope:o.scope,help:o.help});ask=false;all();tick();scrollTo(0,0)}
+let ask=false;
+function submit(force){if(S.done)return fresh();const left=ids().length-Object.keys(S.ans).length;if(left&&!ask&&!force){ask=true;$('sub').textContent=`Còn ${left} câu trống, vẫn nộp`;return}ask=false;S.done=true;S.t1=Date.now();S.end=0;
+  if(!S.again)S.code=enc([S.name,S.cls,S.mode,S.scope,S.t0,S.t1,S.help?1:0,Array.from({length:100},(_,k)=>S.ans[k+1]??'-').join('')]);
+  if(window.speechSynthesis){run++;speechSynthesis.cancel()}all();tick();$('res').scrollIntoView()}
+// ---- giáo viên
+let G=[];try{G=(JSON.parse(localStorage.getItem('tocfl-a1-gv'))||[]).filter(dec)}catch(e){}
+const gsave=()=>{try{localStorage.setItem('tocfl-a1-gv',JSON.stringify(G))}catch(e){}};
+const okA=(o,i)=>o.a[i-1]===String(Q[i].m??0),inO=(o,i)=>o.scope==='all'||(i<=50)===(o.scope==='nghe');
+const mark=o=>{const f=(a,b)=>{let n=0;for(let i=a;i<=b;i++)if(okA(o,i))n++;return n};const n=o.scope==='doc'?null:f(1,50),d=o.scope==='nghe'?null:f(51,100);return{n,d,t:(n||0)+(d||0),m:o.scope==='all'?100:50}};
+const note=o=>[o.mode==='thi'?'Kiểm tra':'Luyện tập',o.help?'có xem lời thoại':''].filter(Boolean).join(', ');
+const rowsG=()=>G.map(dec).filter(Boolean).map(o=>({o,k:mark(o),min:Math.max(1,Math.round((o.t1-o.t0)/6e4))})).sort((a,b)=>b.k.t/b.k.m-a.k.t/a.k.m);
+const ask1=i=>{const x=Q[i],p=x.m!==undefined?x.g.o[x.m]:(x.q||x.s||x.a||(x.g.s||'')&&'Chỗ trống '+i);return(x.q?x.q+' ':x.m!==undefined?'':p+' ')+'→ '+(x.m!==undefined?p:x.o[0])};
+let openC='';
+function teach(){const R=rowsG();if(!R.length){$('gt').innerHTML='<p><small>Chưa có bài nào. Bảng điểm chỉ lưu trên trình duyệt này.</small></p>';return}
+  const h=[];for(let i=1;i<=100;i++){const z=R.filter(r=>inO(r.o,i)),w=z.filter(r=>!okA(r.o,i)).length;if(w)h.push([i,w,z.length])}h.sort((a,b)=>b[1]/b[2]-a[1]/a[2]);
+  $('gt').innerHTML=`<table class="stack"><thead><tr><th>Học sinh</th><th>Lớp</th><th>Nghe</th><th>Đọc</th><th>Tổng</th><th>Phút</th><th>Cách làm</th><th>Câu sai</th></tr></thead><tbody>${R.map(({o,k,min})=>`<tr><td data-l="Học sinh"><b>${esc(o.name)}</b></td><td data-l="Lớp">${esc(o.cls||'–')}</td><td data-l="Nghe">${k.n??'–'}</td><td data-l="Đọc">${k.d??'–'}</td><td data-l="Tổng"><b>${k.t}/${k.m}</b></td><td data-l="Phút">${min}</td><td data-l="Cách làm">${note(o)}</td><td data-l="Câu sai"><button data-op="${esc(o.c)}">${openC===o.c?'Đóng':'Xem'}</button> <button data-rm="${esc(o.c)}" aria-label="Xóa bài của ${esc(o.name)}">Xóa</button></td></tr>${openC===o.c?`<tr><td colspan="8">${ids100.filter(i=>inO(o,i)&&!okA(o,i)).map(i=>`<div class="hs"><b>${i}</b>${zh(ask1(i))}<span>${o.a[i-1]==='-'?'bỏ trống':''}</span></div>`).join('')||'Không có câu sai.'}</td></tr>`:''}`).join('')}</tbody></table>
+  <h2>Câu cả lớp sai nhiều nhất</h2>${h.slice(0,10).map(([i,w,z])=>`<div class="hs"><b>${i}</b>${zh(ask1(i))}<span>${w}/${z} sai</span></div>`).join('')||'<p>Chưa có câu nào sai.</p>'}`}
+const ids100=Array.from({length:100},(_,k)=>k+1);
+const copy=async(t,el,ok)=>{try{await navigator.clipboard.writeText(t);el.textContent=ok}catch(e){el.textContent='Không chép được. Hãy bôi đen rồi chép tay.'}};
+addEventListener('hashchange',()=>{view();scrollTo(0,0)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(b.id==='tv'){play('你好，歡迎你來台灣！',$('vt').querySelector('.ms'));return}
+  if(b.id==='cc'){copy(S.code,b,'Đã chép, hãy gửi cho thầy cô');return}
+  if(b.id==='ad'){const f=$('pc').value.match(/TOCFL1\.[\w-]+\.[a-z0-9]+/g)||[];let n=0,x=0,du=0;f.forEach(c=>{if(!dec(c))x++;else if(G.includes(c))du++;else{G.push(c);n++}});$('gm').textContent=f.length?`Đã thêm ${n} bài.${du?` ${du} mã đã có sẵn.`:''}${x?` ${x} mã bị hỏng, hãy xin lại.`:''}`:'Không thấy mã nào. Mã bắt đầu bằng TOCFL1.';if(n)$('pc').value='';gsave();teach();return}
+  if(b.id==='cp'){const q=v=>/^[=+\-@]/.test(v)?"'"+v:v;copy(['Học sinh\tLớp\tNghe\tĐọc\tTổng\tTrên\tPhút\tCách làm'].concat(rowsG().map(({o,k,min})=>[q(o.name),q(o.cls),k.n??'',k.d??'',k.t,k.m,min,note(o)].map(v=>String(v).replace(/[\t\n]/g,' ')).join('\t'))).join('\n'),$('gm'),'Đã chép. Dán vào Excel hoặc Google Sheets.');return}
+  if(b.id==='xa'){if(b.dataset.y){G=[];gsave();teach();delete b.dataset.y;b.textContent='Xóa hết'}else if(G.length){b.dataset.y=1;b.textContent=`Chắc chắn xóa ${G.length} bài?`;setTimeout(()=>{delete b.dataset.y;b.textContent='Xóa hết'},4000)}return}
+  if(d.op){openC=openC===d.op?'':d.op;teach();return}if(d.rm){G=G.filter(c=>c!==d.rm);gsave();teach();return}
+  if(d.go)go(+d.go);else if(d.play){const k=d.play,t=k[0]==='g'?Q[+k.slice(1)].g.a:Q[+k].a;play(t,b.parentNode.querySelector('.ms'))}
+  else if(d.sc){const s=b.parentNode.querySelector('.sc');s.hidden=!s.hidden;b.setAttribute('aria-expanded',!s.hidden)}
+  else if(b.id==='tn'||b.id==='td'){S.sec=b.id==='tn'?'nghe':'doc';all();$('m').scrollIntoView()}
+  else if(b.id==='sub')submit();else if(b.id==='nw')fresh();
+  else if(b.id==='rw'){const f=ids().filter(i=>!right(i));f.forEach(i=>delete S.ans[i]);S.done=false;S.mode='luyen';S.again=true;S.seed++;all();go(f[0])}
+  else if(b.id==='tm'){if(S.mode==='thi'&&S.end)return;S.end=S.end?0:Date.now()+36e5;save();tick()}});
+document.addEventListener('change',e=>{const t=e.target;let i;if(t.name&&/^q\d/.test(t.name)){i=+t.name.slice(1);S.ans[i]=+t.value}else if(t.dataset.q){i=+t.dataset.q;if(t.value==='')delete S.ans[i];else S.ans[i]=+t.value}else return;ask=false;sheet();save();window.claude?.hot?.snapshot?.(()=>S)});
+function tick(){$('tm').hidden=S.done;if(!S.end){$('tm').textContent='Bấm giờ 60 phút';return}const s=Math.max(0,Math.ceil((S.end-Date.now())/1e3));if(!s&&S.mode==='thi'&&S.on&&!S.done){submit(true);return}$('tm').textContent=s?`Còn ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'Hết giờ'}
+setInterval(tick,1000);
+$('vl').innerHTML=[...Array(15)].map((_,l)=>`<p class="wd"><b>Bài ${l+1}</b><br>${hit.filter(h=>h.l===l+1).map(h=>`<span><a href="#c${h.a[0]}" data-w="${h.a[0]}" style="color:inherit">${zh(h.w)}</a></span>`).join('')}</p>`).join('');
+$('vl').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();if(S.on&&inS(+a.dataset.w)){if(isG())location.hash='lam-bai';view();go(+a.dataset.w)}}});
+function start(d){if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch(e){}}if(good(d)){S=Object.assign(S,d);if(d.on===undefined)S.on=S.done||Object.keys(S.ans).length>0}draw();result();view();tick()}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>
